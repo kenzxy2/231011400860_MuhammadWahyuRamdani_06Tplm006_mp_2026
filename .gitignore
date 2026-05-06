@@ -1,0 +1,83 @@
+# ===== MISCELLANEOUS =====
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# ===== INTELLIJ RELATED =====
+*.iml
+*.ipr
+*.iws
+.idea/
+*.jks
+*.keystore
+
+# ===== VS CODE =====
+.vscode/
+*.code-workspace
+
+# ===== FLUTTER/DART/PUB RELATED =====
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+pubspec.lock
+
+# ===== SYMBOLICATION & OBFUSCATION =====
+app.*.symbols
+app.*.map.json
+
+# ===== ANDROID BUILD ARTIFACTS =====
+/android/app/debug
+/android/app/profile
+/android/app/release
+/android/.gradle/
+/android/gradle/
+/android/local.properties
+
+# ===== IOS BUILD ARTIFACTS =====
+/ios/Flutter/Flutter.framework
+/ios/Flutter/Flutter.podspec
+/ios/Pods/
+/ios/Podfile.lock
+/ios/.symlinks/
+/ios/Flutter/flutter_export_environment.sh
+
+# ===== LINUX BUILD ARTIFACTS =====
+/linux/build/
+
+# ===== MACOS BUILD ARTIFACTS =====
+/macos/build/
+/macos/Pods/
+
+# ===== WINDOWS BUILD ARTIFACTS =====
+/windows/build/
+
+# ===== WEB BUILD ARTIFACTS =====
+/web/lib/generated_plugin_registrant.dart
+
+# ===== ENVIRONMENT FILES =====
+.env
+.env.local
+.env.*.local
+
+# ===== OS-SPECIFIC =====
+.DS_Store
+Thumbs.db
+.dart_tool/
+*.o
+*.so
+*.dylib

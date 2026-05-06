@@ -1,0 +1,9 @@
+{
+  "name": "workshop_app",
+  "short_name": "workshop_app",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "description": "Workshop listing application"
+}
